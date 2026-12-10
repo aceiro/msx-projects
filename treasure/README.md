@@ -104,5 +104,7 @@ The game implements a simple game loop:
 
 Erik Aceiro - 2026
 
-Developed for educational purposes and
-retrocomputing preservation.
+Author of "Arquitetura de Valor: Desenhando Software de Valor com Arquitetura e Engenharia de Software" (2026)"
+- [Arquitetura de Valor](https://www.arquiteturavalor.com.br/)
+- [Website](https://www.erikaceiro.com.br/)
+- [Linkedin](https://www.linkedin.com/in/erikaceiro/)

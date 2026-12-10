@@ -25,8 +25,8 @@ to run on emulators and original MSX hardware.
 
 | Project | Description | Documentation |
 |---------|-------------|---------------|
-| Color Test | Video diagnostics and color palette testing. | [README](color-test/README.md) |
-| Treasure Hunt | A simple game exploring sprites, collision detection, sound, and game loops. | [README](treasure-hunt/README.md) |
+| Color Test | Video diagnostics and color palette testing. | [README](colors/README.md) |
+| Treasure Hunt | A simple game exploring sprites, collision detection, sound, and game loops. | [README](treasure/README.md) |
 
 ## Hardware Architecture
 
@@ -55,12 +55,12 @@ to run on emulators and original MSX hardware.
 ## Repository Structure
 
     msx-projects/
-    ├── color-test/
+    ├── colors/
     │   ├── src/
     │   ├── roms/
     │   ├── Makefile
     │   └── README.md
-    ├── treasure-hunt/
+    ├── treasure/
     │   ├── src/
     │   ├── roms/
     │   ├── Makefile
@@ -77,12 +77,12 @@ Clone the repository:
 
 Build the Color Test:
 
-    cd color-test
+    cd colors
     make
 
 Build the Treasure Hunt:
 
-    cd ../treasure-hunt
+    cd ../treasure
     make
 
 The compiled ROM files are available in each
@@ -105,10 +105,12 @@ The projects are designed to run on:
 
 ## Author
 
-Erik Aceiro
+Erik Aceiro - 2026
 
-Software Architect, Researcher, and Retrocomputing
-Enthusiast.
+Author of "Arquitetura de Valor: Desenhando Software de Valor com Arquitetura e Engenharia de Software" (2026)"
+- [Arquitetura de Valor](https://www.arquiteturavalor.com.br/)
+- [Website](https://www.erikaceiro.com.br/)
+- [Linkedin](https://www.linkedin.com/in/erikaceiro/)
 
 ## About
 
